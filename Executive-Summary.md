@@ -5,7 +5,7 @@ Make a fun and free 3D tower defensive game that challenges the player and becom
 **# High Concept**
 
 Terrifying kaiju are coming for you! Shoot them and build turrets anywhere to help you. Take advantages of different turret matches and upgrade them and your weapon to survive to the end!
-This is an amazing FPS game with tower defense elements, find a way to kill all kaiju or lose the game. Remember, something big awaits...
+This is an amazing FPS game with tower defense elements, find a way to kill all kaiju or lose the game. Be aware, something big awaits...
 
 **# Unique Selling Points**
 
