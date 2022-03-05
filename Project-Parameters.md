@@ -4,7 +4,21 @@
 
 **Engine**: Unity
 
-**Target Platforms**: Platform, RAM, CPU, GPU etc.
+**Target Platforms**: 
+
+This game is available on PC and Android.
+
+Minimum requirement for PC system:
+
+Platform: Windows 7 and above (64bit recommended)
+CPU: AMD Athlon X2
+RAM: 2G
+GPU: NVIDIA GeForce 9500 GT and above
+
+Minimum requirement for Android system:
+
+Platform: Android 6.0 and above
+RAM: 2G
 
 **Primary Programming Language**: C#
 
@@ -17,5 +31,6 @@
 **Software Supported**: Unity
 
 **Target Audience**:
-We recommend people to be at least 12 years old to play this game.
-Paragraphic rationale behind your short-list
+
+Anyone who's 12 years old and above.
+I think people understand or at least have some common knowledge about shooting games when they are 12 or above. And they can be interested in or accept this kind of games.
