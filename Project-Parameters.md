@@ -24,11 +24,11 @@ Minimum requirement for Android system:
 
 **Team Size**: Me
 
-**Project Methodology**: 
+**Project Methodology**: Agile
 
 **Budget**: $#####
 
-**Software Supported**: Unity
+**Software Supported**: Unity, Visual Studio 2019
 
 **Target Audience**:
 
