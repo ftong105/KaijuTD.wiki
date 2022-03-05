@@ -10,15 +10,15 @@ This game is available on PC and Android.
 
 Minimum requirement for PC system:
 
-Platform: Windows 7 and above (64bit recommended)
-CPU: AMD Athlon X2
-RAM: 2G
-GPU: NVIDIA GeForce 9500 GT and above
+* Platform: Windows 7 and above (64bit recommended)
+* CPU: AMD Athlon X2
+* RAM: 2G
+* GPU: NVIDIA GeForce 9500 GT and above
 
 Minimum requirement for Android system:
 
-Platform: Android 6.0 and above
-RAM: 2G
+* Platform: Android 6.0 and above
+* RAM: 2G
 
 **Primary Programming Language**: C#
 
