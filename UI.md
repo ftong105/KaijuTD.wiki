@@ -7,3 +7,4 @@ For the main menu, I'm aiming for simplicity and trying to provide as much as po
 Once the player clicks on options, it would go to this page. A very straight-forward setting page with bars that can be clicked or dragger to change the settings. This page would use the same color theme as the main menu. Clicking on the back button would go back to the main menu. The empty background is the same as the main menu, but a little bit blur and darkened, in order to create a contrast to show different levels of importances.
 
 ![image](https://user-images.githubusercontent.com/84747127/156919227-93f6ab16-64b1-4a8f-bb2a-285d3386b3d8.png)
+
