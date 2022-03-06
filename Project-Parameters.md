@@ -28,7 +28,7 @@ Minimum requirement for Android system:
 
 **Budget**: $0
 
-**Software Supported**: Unity, Visual Studio 2019
+**Software Supported**: Unity, Visual Studio 2019, Figma
 
 **Target Audience**:
 
