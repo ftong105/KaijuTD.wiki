@@ -1,6 +1,6 @@
-**Project duration**: dd.mm.yy - dd.mm.yy ( 8 weeks )
+**Project duration**: 21.02.22 - 15.04.22 ( 8 weeks )
 
-**Alpha due**: due date
+**Alpha due**: 15.04.22
 
 **Engine**: Unity
 
@@ -22,7 +22,7 @@ Minimum requirement for Android system:
 
 **Primary Programming Language**: C#
 
-**Team Size**: Me
+**Team Size**: 1 (Fanggongyuan Tong)
 
 **Project Methodology**: Agile
 
