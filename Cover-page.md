@@ -1,4 +1,4 @@
-**# CS201 Technical Design for Software **
+**# CS201 Technical Design for Software**
 
 **# Proposal**
 
