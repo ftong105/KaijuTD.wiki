@@ -26,7 +26,7 @@ Minimum requirement for Android system:
 
 **Project Methodology**: Agile
 
-**Budget**: $#####
+**Budget**: $0
 
 **Software Supported**: Unity, Visual Studio 2019
 
