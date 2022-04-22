@@ -12,7 +12,7 @@ The HUD of the game is like most of other FPS games, here's one example of the i
 
 ![image](https://user-images.githubusercontent.com/84747127/156939188-adffb533-6427-4252-8279-8a0fd3e3c801.png)
 
-At the left bottom corner it shows the character and the current HP and they are transparent to avoid . At the right bottom corner it shows your current ammo of your weapon in white color. In between them there's a row of turrets for the player to use in game. And lastly on the top there's a bar that shows the current game level. The aim is also to be simple and to provide as much as possible. There is one thing hidden on this screen, is when the player reach the final level, the boss's HP bar will be shown below the level bar.
+At the left bottom corner it shows the character and the current HP and they are transparent to avoid . At the right bottom corner it shows your current ammo of your weapon in white color. In between them there's a row of turrets for the player to use in game. And lastly on the top there's a bar that shows the current game level. The aim is also to be simple and to provide as much as possible. 
 
 ![image](https://user-images.githubusercontent.com/84747127/156939986-65d8a8ef-5e99-4b70-bf5e-c28008cf9ed2.png)
 
